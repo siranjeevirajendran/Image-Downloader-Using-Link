@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Downloader</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="box">
+        <h2>Excel Image Downloader</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="excel" accept=".xlsx" required>
+            <button type="submit">Upload & Download Images</button>
+        </form>
+
+        {% if message %}
+            <p class="message">{{ message }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>
